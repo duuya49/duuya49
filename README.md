@@ -84,9 +84,9 @@ Grow toward **SOC L3 / Senior SOC**, **Threat Hunter**, **Detection Engineer**, 
 
 ## 🤝 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)]([https://www.linkedin.com/in/abdellah-el-aasry])
 [![GitHub](https://img.shields.io/badge/GitHub-duuya49-black?logo=github)](https://github.com/duuya49)
-[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:YOUR_EMAIL)
+[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:elaasryabdellah@gmail.com)
 
 
 
